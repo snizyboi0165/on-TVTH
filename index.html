@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VietSpell - Ôn tập Chính tả & Dấu câu</title>
+  <meta name="description" content="Ứng dụng ôn tập ngữ pháp, chính tả tiếng Việt tương tác theo phong cách Duolingo">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app"></div>
+  <div id="punct-picker" class="punct-picker">
+    <div class="punct-picker-grid"></div>
+  </div>
+  <div id="word-explain-modal" class="explain-modal" onclick="closeExplainModal(event)">
+    <div class="explain-content" onclick="event.stopPropagation()">
+      <button class="explain-close" onclick="closeExplainModal()">&times;</button>
+      <div id="explain-body"></div>
+    </div>
+  </div>
+  <div id="confetti-container"></div>
+  <script src="data.js"></script>
+  <script src="rules.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
